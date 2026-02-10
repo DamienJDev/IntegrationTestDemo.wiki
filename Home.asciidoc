@@ -1,2 +1,10 @@
 
 [Code.txt](https://github.com/user-attachments/files/25197974/Code.txt)
+
+Then call with:
+
+            try {
+                SslOverride.ignoreSSL();
+            } catch (Exception e) {
+                System.out.println("failed to override ssl settings");
+            }
